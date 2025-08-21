@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Jornada Épica de 1 Ano - Flork Style</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2cm;
+        }
+        
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: white;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.4;
+            font-size: 12pt;
+        }
+        
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            border: 4px solid #333;
+            padding: 15px;
+            margin-bottom: 20px;
+            background: #f8f8f8;
+        }
+        
+        .header h1 {
+            margin: 0 0 10px 0;
+            font-size: 24pt;
+            font-weight: bold;
+        }
+        
+        .header p {
+            margin: 0;
+            font-size: 14pt;
+            font-style: italic;
+        }
+        
+        .story-panel {
+            margin: 15px 0;
+            border: 3px solid #333;
+            border-radius: 15px;
+            padding: 15px;
+            background: #fff;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            page-break-inside: avoid;
+        }
+        
+        .panel-1 { background: #ffeeee; }
+        .panel-2 { background: #fff8ee; }
+        .panel-3 { background: #eeffee; }
+        .panel-4 { background: #eef8ff; }
+        .panel-5 { background: #ffeeff; }
+        
+        .flork {
+            font-size: 48pt;
+            flex-shrink: 0;
+            width: 80px;
+            text-align: center;
+        }
+        
+        .speech-bubble {
+            flex-grow: 1;
+            background: white;
+            border: 3px solid #333;
+            border-radius: 15px;
+            padding: 12px 15px;
+            position: relative;
+            font-size: 11pt;
+        }
+        
+        .speech-bubble::before {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 25px;
+            width: 0;
+            height: 0;
+            border-left: 12px solid transparent;
+            border-right: 12px solid transparent;
+            border-top: 12px solid #333;
+        }
+        
+        .speech-bubble::after {
+            content: '';
+            position: absolute;
+            bottom: -9px;
+            left: 27px;
+            width: 0;
+            height: 0;
+            border-left: 10px solid transparent;
+            border-right: 10px solid transparent;
+            border-top: 10px solid white;
+        }
+        
+        .speech-bubble strong {
+            font-size: 12pt;
+            display: block;
+            margin-bottom: 8px;
+        }
+        
+        .speech-bubble em {
+            font-size: 10pt;
+            color: #666;
+            font-style: italic;
+        }
+        
+        .celebration {
+            text-align: center;
+            border: 4px solid #333;
+            padding: 20px;
+            margin: 20px 0;
+            background: #f0f0f0;
+        }
+        
+        .party-flork {
+            font-size: 60pt;
+            margin: 10px 0;
+        }
+        
+        .celebration h2 {
+            margin: 15px 0 10px 0;
+            font-size: 18pt;
+        }
+        
+        .celebration p {
+            margin: 8px 0;
+            font-size: 11pt;
+        }
+        
+        .moral-box {
+            border: 2px dashed #333;
+            padding: 15px;
+            margin: 15px 0;
+            background: #fffacd;
+            text-align: center;
+        }
+        
+        .timeline {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px 0;
+            padding: 10px;
+            border: 2px solid #333;
+            background: #f9f9f9;
+        }
+        
+        .timeline-item {
+            text-align: center;
+            font-size: 10pt;
+        }
+        
+        .timeline-emoji {
+            font-size: 20pt;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 15px;
+            border-top: 2px solid #333;
+            font-size: 10pt;
+            color: #666;
+        }
+        
+        @media print {
+            .no-print { display: none; }
+            
+            body {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎉 A JORNADA ÉPICA DE 1 ANO 🎉</h1>
+            <p>Uma aventura corporativa digna de série da Netflix</p>
+        </div>
+        
+        <div class="timeline">
+            <div class="timeline-item">
+                <span class="timeline-emoji">🚀</span>
+                <strong>DIA 1</strong><br>
+                Começou tudo
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-emoji">🏥</span>
+                <strong>SEMANA 2</strong><br>
+                Plot twist
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-emoji">💪</span>
+                <strong>MÊS 3</strong><br>
+                Recuperação
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-emoji">🔥</span>
+                <strong>MÊS 6</strong><br>
+                Modo guerra
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-emoji">👑</span>
+                <strong>HOJE</strong><br>
+                Veterana!
+            </div>
+        </div>
+        
+        <div class="story-panel panel-1">
+            <span class="flork">😵</span>
+            <div class="speech-bubble">
+                <strong>DIA 1 - O INÍCIO:</strong><br>
+                "Primeiro dia de trabalho! Vou arrasar! Nada pode dar errado!"<br>
+                <em>*famous last words que vão assombrar por semanas*</em>
+            </div>
+        </div>
+        
+        <div class="story-panel panel-2">
+            <span class="flork">🤒</span>
+            <div class="speech-bubble">
+                <strong>PRIMEIRAS SEMANAS - O PLOT TWIST:</strong><br>
+                "Por que meu corpo decidiu fazer greve logo agora? Hospital? Sério?! Nem nos filmes acontece isso!"<br>
+                <em>Plot twist: até o corpo estava nervoso com o emprego novo</em>
+            </div>
+        </div>
+        
+        <div class="story-panel panel-3">
+            <span class="flork">😤</span>
+            <div class="speech-bubble">
+                <strong>FASE RECOVERY MODE ATIVADA:</strong><br>
+                "Tá bom, universo, entendi o recado. Você quer me testar? Mas agora é hora de mostrar do que eu sou feita!"<br>
+                <em>*música épica de montagem de filme começando a tocar no fundo*</em>
+            </div>
+        </div>
+        
+        <div class="story-panel panel-4">
+            <span class="flork">💪</span>
+            <div class="speech-bubble">
+                <strong>MODO GUERREIRA CORPORATIVA:</strong><br>
+                "Cada desafio que aparece eu penso: 'Sério? Depois de hospital e tudo mais, ISSO que vai me derrubar?' Nem pensar!"<br>
+                <em>*energia de protagonista de anime que descobriu seus poderes*</em>
+            </div>
+        </div>
+        
+        <div class="story-panel panel-5">
+            <span class="flork">😎</span>
+            <div class="speech-bubble">
+                <strong>HOJE - LEVEL UP COMPLETO:</strong><br>
+                "1 ano completo! Sobrevivi ao hospital, aos perrengues iniciais, aos prazos impossíveis... Sou praticamente indestrutível agora!"<br>
+                <em>*Achievement Unlocked: Veterana de Guerra Corporativa Level 365*</em>
+            </div>
+        </div>
+        
+        <div class="celebration">
+            <div class="party-flork">🎊</div>
+            <h2>PARABÉNS PELA JORNADA ÉPICA!</h2>
+            <p><strong>De "socorro, preciso de ajuda médica" para "sou uma máquina de trabalhar"</strong></p>
+            <p>Transformação completa em apenas 365 dias!</p>
+        </div>
+        
+        <div class="moral-box">
+            <p><strong>📜 MORAL DA HISTÓRIA:</strong></p>
+            <p>Às vezes o universo testa se você realmente quer algo.<br>
+            E você provou que MUITO quer e que é capaz de superar qualquer obstáculo!</p>
+            <p><em>"Se consegui sobreviver ao início, consigo sobreviver a qualquer coisa!"</em></p>
+        </div>
+        
+        <div style="text-align: center; margin: 20px 0; font-size: 14pt;">
+            <strong>🏆 STATUS ATUAL: LENDA CORPORATIVA CONFIRMADA 🏆</strong>
+        </div>
+        
+        <div class="footer">
+            <p>Feito com muito carinho e humor Flork 💛</p>
+            <p><em>"Porque toda jornada épica merece ser celebrada!"</em></p>
+        </div>
+    </div>
+</body>
+</html>
